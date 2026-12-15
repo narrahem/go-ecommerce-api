@@ -1,6 +1,8 @@
 # Compiled binaries
 /bin/
 /dist/
+/build/
+/tmp/
 *.exe
 main
 
